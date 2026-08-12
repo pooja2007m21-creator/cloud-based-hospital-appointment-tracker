@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Doctor Dashboard | CarePoint</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header class="site-header"><div class="container nav-wrap"><a class="brand" href="index.html"><span class="brand-mark">+</span><span>CarePoint <small>Hospital</small></span></a><nav class="nav-menu"><a href="doctors.html">Doctors</a><a class="active" href="doctor-dashboard.html">Dashboard</a><a href="#" id="logoutLink">Logout</a></nav></div></header>
+<main><section class="dashboard-head"><div class="container"><span class="eyebrow">DOCTOR DASHBOARD</span><h1>Appointment management</h1><p>Review and update patient appointment records.</p></div></section>
+<section class="section"><div class="container"><div class="stat-grid four"><div class="stat-card"><span>All</span><strong id="totalCount">0</strong></div><div class="stat-card"><span>Pending</span><strong id="pendingCount">0</strong></div><div class="stat-card"><span>Confirmed</span><strong id="confirmedCount">0</strong></div><div class="stat-card"><span>Completed</span><strong id="completedCount">0</strong></div></div>
+<div class="toolbar"><input id="appointmentSearch" class="search-input" placeholder="Search patient, doctor or department..."><select id="statusFilter"><option value="">All statuses</option><option>Pending</option><option>Confirmed</option><option>Completed</option><option>Cancelled</option></select></div>
+<div class="panel table-panel"><div class="panel-title"><h2>Appointment records</h2></div><div class="table-wrap"><table><thead><tr><th>Patient</th><th>Doctor</th><th>Date</th><th>Time</th><th>Status</th><th>Manage</th></tr></thead><tbody id="doctorAppointments"></tbody></table></div></div></div></section></main>
+<footer><div class="container footer-wrap"><span>© 2026 CarePoint Hospital</span><span>Doctor dashboard</span></div></footer>
+<script src="js/script.js"></script><script src="js/dashboard.js"></script></body>
+</html>

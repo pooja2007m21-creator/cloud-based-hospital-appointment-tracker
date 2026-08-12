@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Register | CarePoint Hospital</title><link rel="stylesheet" href="css/style.css"></head>
+<body class="auth-page">
+<header class="site-header"><div class="container nav-wrap"><a class="brand" href="index.html"><span class="brand-mark">+</span><span>CarePoint <small>Hospital</small></span></a><nav class="nav-menu"><a href="index.html">Home</a><a href="doctors.html">Doctors</a><a href="login.html">Login</a></nav></div></header>
+<main class="auth-main"><div class="auth-card wide"><div class="auth-icon">+</div><span class="eyebrow">PATIENT REGISTRATION</span><h1>Create your account</h1><p class="muted">Use fictional details for this college project.</p><div id="message"></div>
+<form id="registerForm" novalidate class="form-grid">
+<label>Full name<input id="name" required placeholder="Aarav Kumar"></label>
+<label>Email<input type="email" id="email" required placeholder="aarav@example.com"></label>
+<label>Phone<input id="phone" required pattern="[0-9]{10}" placeholder="9876543210"></label>
+<label>Password<input type="password" id="password" required minlength="6" placeholder="At least 6 characters"></label>
+<label>Confirm password<input type="password" id="confirmPassword" required placeholder="Re-enter password"></label>
+<label>Date of birth<input type="date" id="dob"></label>
+<button class="btn btn-primary btn-block full" type="submit">Create Patient Account</button>
+</form><p class="auth-footer">Already registered? <a href="login.html">Login here</a></p></div></main>
+<script src="js/script.js"></script><script src="js/auth.js"></script></body>
+</html>

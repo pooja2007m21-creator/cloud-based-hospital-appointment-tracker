@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Login | CarePoint Hospital</title><link rel="stylesheet" href="css/style.css"></head>
+<body class="auth-page">
+<header class="site-header"><div class="container nav-wrap"><a class="brand" href="index.html"><span class="brand-mark">+</span><span>CarePoint <small>Hospital</small></span></a><nav class="nav-menu"><a href="index.html">Home</a><a href="doctors.html">Doctors</a><a href="register.html">Register</a></nav></div></header>
+<main class="auth-main"><div class="auth-card"><div class="auth-icon">+</div><span class="eyebrow">WELCOME BACK</span><h1>Sign in to CarePoint</h1><p class="muted">Access your appointments and dashboard.</p><div id="message"></div>
+<form id="loginForm" novalidate>
+<label>Email<input type="email" id="email" required placeholder="you@example.com"></label>
+<label>Password<input type="password" id="password" required minlength="6" placeholder="Enter your password"></label>
+<button class="btn btn-primary btn-block" type="submit">Login</button>
+</form>
+<div class="demo-box"><strong>Demo accounts</strong><br>Patient: patient@example.com / patient123<br>Doctor: doctor@example.com / doctor123<br>Admin: admin@example.com / admin123</div>
+<p class="auth-footer">New patient? <a href="register.html">Create an account</a></p></div></main>
+<script src="js/script.js"></script><script src="js/auth.js"></script></body>
+</html>

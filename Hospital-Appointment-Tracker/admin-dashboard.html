@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Admin Dashboard | CarePoint</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header class="site-header"><div class="container nav-wrap"><a class="brand" href="index.html"><span class="brand-mark">+</span><span>CarePoint <small>Hospital</small></span></a><nav class="nav-menu"><a class="active" href="admin-dashboard.html">Admin</a><a href="#" id="logoutLink">Logout</a></nav></div></header>
+<main><section class="dashboard-head"><div class="container"><span class="eyebrow">ADMINISTRATION</span><h1>Hospital overview</h1><p>Manage sample doctors, patients and appointment records.</p></div></section>
+<section class="section"><div class="container"><div class="stat-grid four"><div class="stat-card"><span>Doctors</span><strong id="doctorCount">0</strong></div><div class="stat-card"><span>Patients</span><strong id="patientCount">0</strong></div><div class="stat-card"><span>Appointments</span><strong id="appointmentCount">0</strong></div><div class="stat-card"><span>Pending</span><strong id="pendingCount">0</strong></div></div>
+<div class="toolbar"><input id="appointmentSearch" class="search-input" placeholder="Search appointments..."><select id="statusFilter"><option value="">All statuses</option><option>Pending</option><option>Confirmed</option><option>Completed</option><option>Cancelled</option></select></div>
+<div class="panel table-panel"><div class="panel-title"><h2>Appointment records</h2></div><div class="table-wrap"><table><thead><tr><th>Patient</th><th>Doctor</th><th>Department</th><th>Date</th><th>Status</th><th>Actions</th></tr></thead><tbody id="adminAppointments"></tbody></table></div></div>
+<div class="admin-grid"><div class="panel"><div class="panel-title"><h2>Doctors</h2></div><div id="adminDoctors"></div></div><div class="panel"><div class="panel-title"><h2>Patients</h2></div><div id="adminPatients"></div></div></div></div></section></main>
+<footer><div class="container footer-wrap"><span>© 2026 CarePoint Hospital</span><span>Admin dashboard</span></div></footer>
+<script src="js/script.js"></script><script src="js/dashboard.js"></script></body>
+</html>
